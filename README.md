@@ -2,7 +2,7 @@
 
 This repository accompanies the paper A-MAR submitted to ACM ICMR 2025. AMAR enables intelligent querying of art knowledge graphs with support for both text and visual inputs, featuring agentic reasoning capabilities for complex art-related questions.
 
-## 🎯 Overview
+## Overview
 
 AMAR is a specialized RAG system that:
 - **Builds knowledge graphs** from art-related text documents (Wikipedia pages, art descriptions, etc.)
@@ -11,7 +11,7 @@ AMAR is a specialized RAG system that:
 - **Evaluates on ArtCoT-QA** dataset for Visual Question Answering (VQA) on artworks
 - **Supports multiple LLM backends** including OpenAI GPT-4 and AWS Bedrock (Claude)
 
-## 🏗️ Architecture
+## Architecture
 
 The system consists of several key components:
 
@@ -32,7 +32,7 @@ The system consists of several key components:
 - **`artcot_qa_generation/`**: ArtCoT-QA dataset generation
   - `generate_artcot_qa.py`: Generate question-answer pairs with chain-of-thought reasoning
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -107,7 +107,7 @@ python scripts/inference_eval_vqa.py \
 
 See [EVALUATION.md](EVALUATION.md) for detailed evaluation instructions.
 
-## 📊 Features
+## Features
 
 ### 1. Knowledge Graph Construction
 
