@@ -1,0 +1,115 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+*.whl
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE / Editor Files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+*.log
+*.log.*
+log/
+logs/
+
+# Caches
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.history/
+temp/
+tmp/
+
+# ArtRAG-specific: Generated knowledge graphs
+built_graph/
+
+# ArtRAG-specific: Data files
+data/
+
+# ArtRAG-specific: Output directories
+output_*/
+*_output/
+generated_descriptions_*.json
+mean_scores_*.json
+args_*.json
+
+# Large data files
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.hdf5
+
+# Model files (if large)
+models/llm/
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.pth
+
+# SLURM job files
+*.sbatch
+slurm-*.out
+slurm-*.err
+
+# Test outputs
+test_*.pyc
+.pytest_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
+.tox/
+
+# Project-specific temporary files
+*.tmp
+*.bak
+*.backup
+*.orig
+
+# Documentation builds
+docs/_build/
+site/
+
+# AI/ML specific
+wandb/
+mlruns/
+.checkpoints/
+
+# OS files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
