@@ -9,7 +9,7 @@ AMAR is a specialized RAG system that:
 - **Supports multimodal queries** combining text questions with painting images
 - **Provides agentic reasoning** with planning capabilities for complex art analysis tasks
 - **Evaluates on ArtCoT-QA** dataset for Visual Question Answering (VQA) on artworks
-- **Supports multiple LLM backends** including OpenAI GPT-4 and AWS Bedrock (Claude)
+- **Supports multiple LLM backends** including OpenAI GPT-5 and AWS Bedrock (Claude) like Cluade4.5 Sonnet, Cluade4.5 Haiku, and Mistral Large 3.
 
 ## Architecture
 
